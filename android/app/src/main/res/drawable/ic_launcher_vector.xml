@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path
+        android:fillColor="#0B1117"
+        android:pathData="M0,0h512v512h-512z" />
+    <path
+        android:fillColor="#111923"
+        android:pathData="M64,64h384v384h-384z" />
+    <!-- Dragon left chevron -->
+    <path
+        android:fillColor="#E04F5F"
+        android:pathData="M148,148 L244,256 L148,364 L112,328 L184,256 L112,184 Z" />
+    <!-- Tiger right chevron -->
+    <path
+        android:fillColor="#E6A23C"
+        android:pathData="M364,148 L268,256 L364,364 L400,328 L328,256 L400,184 Z" />
+    <!-- Tie center diamond -->
+    <path
+        android:fillColor="#2CA87F"
+        android:pathData="M256,204 L302,256 L256,308 L210,256 Z" />
+    <path
+        android:fillColor="#0B1117"
+        android:pathData="M256,232 L278,256 L256,280 L234,256 Z" />
+</vector>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dt_canvas">#0B1117</color>
+    <color name="dt_surface">#111923</color>
+    <color name="dt_hairline">#223041</color>
+    <color name="dt_ink">#E8EEF5</color>
+    <color name="dt_dragon">#E04F5F</color>
+    <color name="dt_tiger">#E6A23C</color>
+    <color name="dt_tie">#2CA87F</color>
+</resources>

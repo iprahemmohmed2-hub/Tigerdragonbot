@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #0B1117;
+  --color-surface: #111923;
+  --color-surface-raised: #16202C;
+  --color-surface-hover: #1B2736;
+  --color-hairline: #223041;
+  --color-hairline-strong: #2E4057;
+
+  --color-ink: #E8EEF5;
+  --color-ink-secondary: #9FB0C3;
+  --color-ink-muted: #6E8299;
+
+  --color-dragon: #E04F5F;
+  --color-dragon-deep: #3A161D;
+  --color-tiger: #E6A23C;
+  --color-tiger-deep: #382811;
+  --color-tie: #2CA87F;
+  --color-tie-deep: #103227;
+  --color-accent: #58A6FF;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle dark scrollbars for roadmaps and data tables */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1117;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #243242;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #33465D;
+}
+
+@media print {
+  aside, header, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+}

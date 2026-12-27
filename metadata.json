@@ -1,0 +1,6 @@
+{
+  "name": "Dragon Tiger AI Bot",
+  "description": "Smart game analysis assistant for Dragon Tiger with live screen monitoring, automatic result recognition, statistical probability calculations, floating overlay HUD, bankroll guidance, and Android APK/PWA support.",
+  "requestFramePermissions": ["display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

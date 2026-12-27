@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0B1117"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="#111923" stroke="#223041" stroke-width="6"/>
+  <!-- Left Crimson Dragon Half -->
+  <path d="M132 132 L248 256 L132 380 L96 344 L184 256 L96 168 Z" fill="#E04F5F"/>
+  <!-- Right Amber Tiger Half -->
+  <path d="M380 132 L264 256 L380 380 L416 344 L328 256 L416 168 Z" fill="#E6A23C"/>
+  <!-- Center Emerald Tie Diamond -->
+  <polygon points="256,196 310,256 256,316 202,256" fill="#2CA87F"/>
+  <polygon points="256,228 282,256 256,284 230,256" fill="#0B1117"/>
+</svg>

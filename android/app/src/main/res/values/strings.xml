@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dragon Tiger AI Bot</string>
+    <string name="overlay_channel_name">Screen Monitor Service</string>
+    <string name="overlay_channel_desc">Displays live status while monitoring screen for Dragon Tiger results.</string>
+</resources>
